@@ -16,7 +16,7 @@ $$\color{#640B11}{\text{\small{Pinkie}}}$$
 
 $$\color{#787878}{\text{\small{She 𓏵 Her}}}$$
 
-$$\color{#223F3A}{\text{\small{𑣲 takennn <33 .ᐟ}}}$$
+$$\color{#223F3A}{\text{\small{full info on straw .ᐟ}}}$$
 
 <img src="https://github.com/user-attachments/assets/0772f675-be8c-4629-9b44-bb344c436bc1" />
 
